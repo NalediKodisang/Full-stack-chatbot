@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>ShopAssist</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+ <div class="chat-container">
+
+    <div class="chat-header">
+    <h1>ShopAssist</h1>
+
+    <p>AI Customer Support Assistant</p>
+
+    </div>
+    <div id="chat-messages" class="chat-messages">
+        <div class="message bot-message">
+            Hello! 👋 How can I help you today?
+        </div> 
+
+        <div class="message user-message">
+            Where is my order?
+        </div>
+      <div class="chat-input">
+        <input 
+        id="message-input"
+        type="text" 
+        placeholder="Type your message...">
+
+          <button id="send-button">
+            send
+          </button>
+      </div>
+    
+
+  
+    
+ </div>
+
+    <<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
