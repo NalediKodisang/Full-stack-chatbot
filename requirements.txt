@@ -8,8 +8,7 @@ Flask
 
 # =========================================
 # GROQ AI CLIENT
-# Allows Flask to communicate with
-# the cloud AI model.
+# Connects ShopAssist to the cloud AI model.
 # =========================================
 
 groq
@@ -17,8 +16,16 @@ groq
 
 # =========================================
 # ENVIRONMENT VARIABLES
-# Allows Python to safely read values
-# stored inside the .env file.
+# Loads our private .env configuration.
 # =========================================
 
 python-dotenv
+
+
+# =========================================
+# PRODUCTION SERVER
+# Runs Flask in a production environment
+# when deployed to the cloud.
+# =========================================
+
+gunicorn
