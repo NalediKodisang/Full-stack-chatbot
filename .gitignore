@@ -1,0 +1,45 @@
+# =========================================
+# PYTHON CACHE
+# Ignore Python's temporary cache files.
+# =========================================
+
+__pycache__/
+*.py[cod]
+
+
+# =========================================
+# ENVIRONMENT VARIABLES
+# Ignore files containing private settings
+# and API keys.
+# =========================================
+
+.env
+
+
+# =========================================
+# SQLITE DATABASE
+# Ignore the local development database.
+# The production database will be handled
+# separately when we deploy.
+# =========================================
+
+*.db
+
+
+# =========================================
+# VIRTUAL ENVIRONMENTS
+# Ignore virtual environments if one is
+# created in the future.
+# =========================================
+
+venv/
+.venv/
+
+
+# =========================================
+# OPERATING SYSTEM FILES
+# Ignore unnecessary Windows/macOS files.
+# =========================================
+
+.DS_Store
+Thumbs.db

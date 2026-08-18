@@ -2,47 +2,199 @@
 <html lang="en">
 
 <head>
+    <!-- =========================================
+         PAGE INFORMATION
+         Defines the document and connects our CSS.
+    ========================================= -->
+
     <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>ShopAssist</title>
 
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
+
 <body>
- <div class="chat-container">
 
-    <div class="chat-header">
-    <h1>ShopAssist</h1>
+    <!-- =========================================
+         MAIN CHAT CONTAINER
+         Holds the entire ShopAssist application.
+    ========================================= -->
 
-    <p>AI Customer Support Assistant</p>
+    <div class="chat-container">
+
+
+        <!-- =========================================
+             CHAT HEADER
+             Displays the ShopAssist brand and status.
+        ========================================= -->
+
+        <div class="chat-header">
+
+
+            <!-- =========================================
+                 BRAND SECTION
+            ========================================= -->
+
+            <div class="brand">
+
+                <!-- ShopAssist icon -->
+                <div class="brand-icon">
+                    🛍️
+                </div>
+
+
+                <!-- Brand name and description -->
+                <div>
+
+                    <h1>ShopAssist</h1>
+
+                    <p>AI Customer Support Assistant</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================================
+                 ONLINE STATUS
+                 Shows that the AI is available.
+            ========================================= -->
+
+            <div class="status">
+
+                <span class="status-dot"></span>
+
+                <span>Online</span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =========================================
+             CHAT MESSAGES
+             This is where conversations appear.
+        ========================================= -->
+
+        <div id="chat-messages" class="chat-messages">
+
+
+            <!-- =========================================
+                 INITIAL BOT MESSAGE
+            ========================================= -->
+
+            <div class="message-row bot-row">
+
+
+                <!-- Bot avatar -->
+                <div class="avatar bot-avatar">
+                    🤖
+                </div>
+
+
+                <!-- Bot message -->
+                <div class="message bot-message">
+
+                    <span class="message-name">
+                        ShopAssist
+                    </span>
+
+                    Hello! 👋 How can I help you today?
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 SAMPLE USER MESSAGE
+                 We will remove this later once the
+                 conversation system is fully polished.
+            ========================================= -->
+
+            <div class="message-row user-row">
+
+
+                <!-- User message -->
+                <div class="message user-message">
+
+                    <span class="message-name">
+                        You
+                    </span>
+
+                    Where is my order?
+
+                </div>
+
+
+                <!-- User avatar -->
+                <div class="avatar user-avatar">
+                    👤
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =========================================
+             INPUT AREA
+             Allows the user to send messages.
+        ========================================= -->
+
+        <div class="chat-input-container">
+
+
+            <!-- Message input -->
+            <input
+                id="message-input"
+                type="text"
+                placeholder="Ask ShopAssist anything..."
+                autocomplete="off"
+            >
+
+
+            <!-- Send button -->
+            <button id="send-button" type="button">
+
+                Send
+
+            </button>
+
+        </div>
+
+
+
+        <!-- =========================================
+             FOOTER
+             Small branding/privacy message.
+        ========================================= -->
+
+        <div class="chat-footer">
+
+            <span>Powered by</span>
+
+            <strong>ShopAssist AI</strong>
+
+        </div>
+
 
     </div>
-    <div id="chat-messages" class="chat-messages">
-        <div class="message bot-message">
-            Hello! 👋 How can I help you today?
-        </div> 
 
-        <div class="message user-message">
-            Where is my order?
-        </div>
-      <div class="chat-input">
-        <input 
-        id="message-input"
-        type="text" 
-        placeholder="Type your message...">
 
-          <button id="send-button">
-            send
-          </button>
-      </div>
-    
+    <!-- =========================================
+         JAVASCRIPT
+         Loads our chatbot functionality.
+    ========================================= -->
 
-  
-    
- </div>
-
-    <<script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
 

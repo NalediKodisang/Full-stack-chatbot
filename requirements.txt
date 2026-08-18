@@ -1,0 +1,5 @@
+# Flask web framework
+Flask
+
+# Ollama Python package
+ollama
