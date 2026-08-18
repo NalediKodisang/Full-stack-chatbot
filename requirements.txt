@@ -1,5 +1,24 @@
-# Flask web framework
+# =========================================
+# WEB FRAMEWORK
+# Runs the ShopAssist backend.
+# =========================================
+
 Flask
 
-# Ollama Python package
-ollama
+
+# =========================================
+# GROQ AI CLIENT
+# Allows Flask to communicate with
+# the cloud AI model.
+# =========================================
+
+groq
+
+
+# =========================================
+# ENVIRONMENT VARIABLES
+# Allows Python to safely read values
+# stored inside the .env file.
+# =========================================
+
+python-dotenv
