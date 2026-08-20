@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- =========================================
+         PAGE INFORMATION
+         Defines the document and connects our CSS.
+    ========================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopAssist — AI Customer Support Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='landing.css') }}">
+</head>
+
+
+<body>
+
+    <!-- =========================================
+         HERO SECTION
+         First thing a visitor sees — brand,
+         tagline, and the button into the app.
+    ========================================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <!-- Brand -->
+            <div class="landing-brand">
+                <div class="brand-icon">🛍️</div>
+                <span>ShopAssist</span>
+            </div>
+
+            <h1>Your AI-powered customer support assistant, online 24/7.</h1>
+
+            <p class="hero-subtitle">
+                ShopAssist answers shopping and support questions instantly —
+                no waiting in a queue, no repeating yourself.
+            </p>
+
+            <!-- Launch button -->
+            <a href="{{ url_for('chat_page') }}" class="btn-launch">
+                Try ShopAssist
+                <span class="arrow">→</span>
+            </a>
+
+            <p class="hero-note">Free to try. No sign-up required.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FEATURES SECTION
+         Highlights what ShopAssist actually does.
+    ========================================= -->
+
+    <section class="features">
+
+        <h2>What ShopAssist can do</h2>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>Real-Time Chat</h3>
+                <p>Ask a question and get a clear, helpful answer back instantly.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Conversation-Aware</h3>
+                <p>ShopAssist follows the flow of the conversation, not just one message at a time.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast AI Responses</h3>
+                <p>Powered by Groq for near-instant replies, even under load.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Private by Default</h3>
+                <p>Anonymous browser sessions — no account needed to get help.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="landing-footer">
+        <p>Built by Naledi Kodisang · <a href="https://github.com/NalediKodisang/Full-stack-chatbot" target="_blank">View on GitHub</a></p>
+    </footer>
+
+</body>
+
+</html>

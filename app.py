@@ -128,11 +128,23 @@ Rules:
 
 # =========================================
 # HOME ROUTE
-# Displays the ShopAssist chatbot interface.
+# Displays the ShopAssist landing page.
 # =========================================
 
 @app.route("/")
 def home():
+
+    return render_template("landing.html")
+
+
+# =========================================
+# CHAT PAGE ROUTE
+# Displays the actual ShopAssist chatbot
+# interface, reached via the landing page.
+# =========================================
+
+@app.route("/app")
+def chat_page():
 
     return render_template("index.html")
 

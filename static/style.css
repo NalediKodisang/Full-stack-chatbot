@@ -435,6 +435,7 @@ body {
 .chat-footer {
     display: flex;
 
+    align-items: center;
     justify-content: center;
 
     gap: 7px;
@@ -446,6 +447,28 @@ body {
     color: #8da0ad;
 
     font-size: 11px;
+
+    position: relative;
+}
+
+
+/* =========================================
+   FOOTER HOME LINK
+========================================= */
+
+.footer-home-link {
+    position: absolute;
+    left: 16px;
+
+    color: #14b8a6;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.footer-home-link:hover {
+    text-decoration: underline;
 }
 
 
